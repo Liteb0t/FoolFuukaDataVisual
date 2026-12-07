@@ -1,0 +1,4 @@
+*.sql
+*.json
+*venv/
+build/

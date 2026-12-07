@@ -1,0 +1,12 @@
+CREATE TABLE Post(
+	is_op BOOLEAN NOT NULL,
+	id INTEGER NOT NULL,
+	board TEXT,
+	sub_id INTEGER NOT NULL,
+	thread_id INTEGER NOT NULL,
+	timestamp INTEGER NOT NULL,
+	name TEXT NOT NULL,
+	trip TEXT,
+	title TEXT,
+	comment TEXT NOT NULL
+);
